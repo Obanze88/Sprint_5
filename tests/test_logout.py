@@ -23,8 +23,6 @@ class TestLogout:
 
         logout_button.click()
 
-        WebDriverWait(driver, 5).until(
-            expected_conditions.url_contains('/login')
-        )
-
-        assert '/login' in driver.current_url
+        assert WebDriverWait(driver, 5).until(
+    expected_conditions.url_contains('/login')
+)

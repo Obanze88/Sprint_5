@@ -8,7 +8,7 @@ from data import BASE_URL, generate_email, generate_password
 def register_user(driver):
     email = generate_email()
     password = generate_password()
-    name = 'Олег'
+    name = 'Кирилл'
 
     driver.get(BASE_URL + 'register')
 

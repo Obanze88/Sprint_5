@@ -15,11 +15,9 @@ class TestPersonalAccount:
 
         driver.find_element(*Locators.PERSONAL_ACCOUNT_LINK).click()
 
-        WebDriverWait(driver, 5).until(
-            expected_conditions.url_contains('/account')
-        )
-
-        assert '/account' in driver.current_url
+        assert WebDriverWait(driver, 5).until(
+    expected_conditions.url_contains('/account')
+)
 
     def test_go_to_constructor_from_account(self, driver):
         email, password = register_user(driver)
@@ -53,8 +51,6 @@ class TestPersonalAccount:
 
         driver.find_element(*Locators.LOGO_LINK).click()
 
-        WebDriverWait(driver, 5).until(
-            expected_conditions.url_to_be(BASE_URL)
-        )
-
-        assert driver.current_url == BASE_URL
+        assert WebDriverWait(driver, 5).until(
+    expected_conditions.url_to_be(BASE_URL)
+)
